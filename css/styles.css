@@ -1,0 +1,57 @@
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.line{
+margin-top: 10px;
+width:70em;
+height: 1px;
+background-color:rgb(198, 194, 194);
+}
+h2{
+    text-align: center;
+}
+section{
+    display:flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.center{
+    display: flex;
+    justify-content: center;
+}
+.card_nav{
+    display: flex;
+    flex-direction: column;
+}
+.price{
+    margin: 10px 0px 10px 0px;
+    color: rgb(98, 170, 252);
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background-color: rgb(72,  157, 255);
+    border-radius: 15px;
+    height: 48px;
+    width: 131px;
+    transition: 0.3s;
+}
+.column{
+    display: flex;
+
+}
+.column1{
+      display: flex;
+}
+p{
+    font-size: 2rem;
+}
+.button:hover{
+    background-color: rgb(98, 170, 252);
+}
